@@ -1,0 +1,126 @@
+[
+  {
+    "name": "Hadongkwan",
+    "name_ko": "하동관",
+    "category": "restaurant",
+    "note": "Seoul institution for gomtang — a clear beef-and-rice soup. Going strong since 1939.",
+    "lat": 37.5111468,
+    "lng": 127.0596712,
+    "maps_url": "https://www.google.co.kr/maps/place/Hadongkwan/data=!4m6!3m5!1s0x357ca440276ff1af:0xa90e1b899de618fa!8m2!3d37.5111468!4d127.0596712!16s%2Fg%2F11h5v_t_28?entry=ttu&g_ep=EgoyMDI2MDYyNC4wIKXMDSoASAFQAw%3D%3D",
+    "tags": ["korean", "soup", "lunch"],
+    "near_venue": true
+  },
+  {
+    "name": "Paulie's",
+    "name_ko": "",
+    "category": "restaurant",
+    "note": "",
+    "lat": 37.509383,
+    "lng": 127.0610908,
+    "maps_url": "https://www.google.co.kr/maps/place/Paulie's/data=!3m1!4b1!4m6!3m5!1s0x357ca46aa3ecedc5:0x22032065e12f8885!8m2!3d37.509383!4d127.0610908!16s%2Fg%2F11dxm38p_b?entry=ttu&g_ep=EgoyMDI2MDYyNC4wIKXMDSoASAFQAw%3D%3D",
+    "tags": [],
+    "near_venue": true
+  },
+  {
+    "name": "Baegmidang",
+    "name_ko": "백미당",
+    "category": "dessert",
+    "note": "Organic-milk soft-serve ice cream — an easy sweet stop near COEX.",
+    "lat": 37.5086804,
+    "lng": 127.0597816,
+    "maps_url": "https://www.google.co.kr/maps/place/Baegmidang/data=!4m10!1m2!2m1!1z67Cx66-464u5IO2YhOuMgOuwse2ZlOygkA!3m6!1s0x357ca50077657839:0xeb78945c8d8aa891!8m2!3d37.5086804!4d127.0597816!15sChnrsLHrr7jri7kg7ZiE64yA67Cx7ZmU7KCQIgOIAQFaHSIb67Cx66-4IOuLuSDtmITrjIAg67Cx7ZmU7KCQkgEOaWNlX2NyZWFtX3Nob3CaAURDaTlEUVVsUlFVTnZaRU5vZEhsalJqbHZUMnhDTkZaWFJqQlViR3cyWWtadmVGWlhaR2hpYTA1clRUTndSMDFHUlJBQuABAPoBBAgAEBg!16s%2Fg%2F11wh6kq51q?entry=ttu&g_ep=EgoyMDI2MDYyNC4wIKXMDSoASAFQAw%3D%3D",
+    "tags": ["icecream", "dessert"],
+    "near_venue": true
+  },
+  {
+    "name": "Sushi Hiroba",
+    "name_ko": "",
+    "category": "restaurant",
+    "note": "Japanese sushi spot a short hop from the venue.",
+    "lat": 37.5148973,
+    "lng": 127.0526062,
+    "maps_url": "https://www.google.co.kr/maps/place/Sushi+Hiroba/data=!3m1!4b1!4m6!3m5!1s0x357ca46db8f7a6fb:0x40a1fef942f600ec!8m2!3d37.5148973!4d127.0526062!16s%2Fg%2F1tm0r2xk?entry=ttu&g_ep=EgoyMDI2MDYyNC4wIKXMDSoASAFQAw%3D%3D",
+    "tags": ["japanese", "sushi"],
+    "near_venue": true
+  },
+  {
+    "name": "Dongria",
+    "name_ko": "",
+    "category": "restaurant",
+    "note": "",
+    "lat": 37.5028138,
+    "lng": 127.0506214,
+    "maps_url": "https://www.google.co.kr/maps/place/Dongria/data=!3m1!4b1!4m6!3m5!1s0x357ca543dfe20293:0x7bdaa360241efa01!8m2!3d37.5028138!4d127.0506214!16s%2Fg%2F11k3vvm1h_?entry=ttu&g_ep=EgoyMDI2MDYyNC4wIKXMDSoASAFQAw%3D%3D",
+    "tags": []
+  },
+  {
+    "name": "Sindonggung Gamjatang (Seolleung)",
+    "name_ko": "신동궁감자탕 선릉점",
+    "category": "restaurant",
+    "note": "Gamjatang — hearty pork-back-bone & potato stew. Great comfort food, good late.",
+    "lat": 37.5041008,
+    "lng": 127.0528862,
+    "maps_url": "https://www.google.co.kr/maps/place/Sindonggung+Gamjatang+Seolleung+Branch/data=!3m1!4b1!4m6!3m5!1s0x357ca41050472b45:0x2e1025a1288c1a95!8m2!3d37.5041008!4d127.0528862!16s%2Fg%2F1v6p2696?entry=ttu&g_ep=EgoyMDI2MDYyNC4wIKXMDSoASAFQAw%3D%3D",
+    "tags": ["korean", "soup", "latenight"]
+  },
+  {
+    "name": "Yucheon Naengmyeon",
+    "name_ko": "유천냉면",
+    "category": "noodle",
+    "note": "Naengmyeon — chilled buckwheat noodles, perfect in summer.",
+    "lat": 37.5285072,
+    "lng": 127.1155719,
+    "maps_url": "https://www.google.co.kr/maps/place/Yucheon+Naengmyeon/data=!3m1!4b1!4m6!3m5!1s0x357ca55cce5c98e9:0x7cb3f355903095ca!8m2!3d37.5285072!4d127.1155719!16s%2Fg%2F1tdppm21?entry=ttu&g_ep=EgoyMDI2MDYyNC4wIKXMDSoASAFQAw%3D%3D",
+    "tags": ["korean", "noodles"]
+  },
+  {
+    "name": "Yangsando (Yeoksam)",
+    "name_ko": "양산도 역삼점",
+    "category": "restaurant",
+    "note": "",
+    "lat": 37.4977744,
+    "lng": 127.0324673,
+    "maps_url": "https://www.google.co.kr/maps/place/%EC%96%91%EC%82%B0%EB%8F%84+%EC%97%AD%EC%82%BC%EC%A0%90/data=!3m1!4b1!4m6!3m5!1s0x357ca10063c30989:0x35ba96640e1007ec!8m2!3d37.4977744!4d127.0324673!16s%2Fg%2F11y9hrxf_6?entry=ttu&g_ep=EgoyMDI2MDYyNC4wIKXMDSoASAFQAw%3D%3D",
+    "tags": []
+  },
+  {
+    "name": "Jeremy's Burger",
+    "name_ko": "제레미버거",
+    "category": "restaurant",
+    "note": "Casual burger joint.",
+    "lat": 37.4856221,
+    "lng": 127.0372622,
+    "maps_url": "https://www.google.co.kr/maps/place/Jeremy's+Burger/data=!4m10!1m2!2m1!1z7KCc66CI66-467KE6rGw!3m6!1s0x357ca1a584b801b1:0xd1b4419e90a1c79!8m2!3d37.4856221!4d127.0372622!15sCg_soJzroIjrr7jrsoTqsbBaEiIQ7KCc66CI66-4IOuyhOqxsJIBFGhhbWJ1cmdlcl9yZXN0YXVyYW504AEA!16s%2Fg%2F11j4mm52b4?entry=ttu&g_ep=EgoyMDI2MDYyNC4wIKXMDSoASAFQAw%3D%3D",
+    "tags": ["burger", "casual"]
+  },
+  {
+    "name": "Soinsu Seoul",
+    "name_ko": "소인수서울 본점",
+    "category": "korean_bbq",
+    "note": "",
+    "lat": 37.549707,
+    "lng": 127.044548,
+    "maps_url": "https://www.google.co.kr/maps/place/%EC%86%8C%EC%9D%B8%EC%88%98%EC%84%9C%EC%9A%B8+%EB%B3%B8%EC%A0%90/data=!3m1!4b1!4m6!3m5!1s0x357ca5676b66b3fd:0x9151d43230db90d9!8m2!3d37.549707!4d127.044548!16s%2Fg%2F11hhn36gps?entry=ttu&g_ep=EgoyMDI2MDYyNC4wIKXMDSoASAFQAw%3D%3D",
+    "tags": ["beef"]
+  },
+  {
+    "name": "Le Chamber",
+    "name_ko": "르 챔버",
+    "category": "bar",
+    "note": "Acclaimed speakeasy-style cocktail bar — a regular on Asia's 50 Best Bars.",
+    "lat": 37.5262177,
+    "lng": 127.0410396,
+    "maps_url": "https://www.google.co.kr/maps/place/Le+Chamber/data=!3m1!4b1!4m6!3m5!1s0x357ca4786b6a7feb:0xb43dbb063dbfc295!8m2!3d37.5262177!4d127.0410396!16s%2Fg%2F11bz0yrg14?entry=ttu&g_ep=EgoyMDI2MDYyNC4wIKXMDSoASAFQAw%3D%3D",
+    "tags": ["cocktails", "nightlife"]
+  },
+  {
+    "name": "Samwon Garden",
+    "name_ko": "삼원가든",
+    "category": "korean_bbq",
+    "note": "Landmark galbi (marinated short-rib BBQ) in a leafy garden setting, since 1976.",
+    "lat": 37.5249265,
+    "lng": 127.0325905,
+    "maps_url": "https://www.google.co.kr/maps/place/Samwon+Garden/data=!3m1!4b1!4m6!3m5!1s0x357ca38ef1f5fdfd:0xd25334e1de333f25!8m2!3d37.5249265!4d127.0325905!16s%2Fg%2F1tfybj1d?entry=ttu&g_ep=EgoyMDI2MDYyNC4wIKXMDSoASAFQAw%3D%3D",
+    "tags": ["bbq", "galbi"]
+  }
+]

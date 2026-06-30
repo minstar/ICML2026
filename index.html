@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Seoul × ICML 2026 — a local's guide</title>
+  <meta name="description" content="Restaurants I love and places worth seeing around COEX, from a local attending ICML 2026 in Seoul." />
+
+  <!-- Nice link previews when shared -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Seoul × ICML 2026 — a local's guide" />
+  <meta property="og:description" content="Restaurants I love and places worth seeing around COEX, from a local attending ICML 2026." />
+
+  <!-- Emoji favicon, no asset file needed -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🍜%3C/text%3E%3C/svg%3E" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Leaflet map -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+        integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- ===================== Header / nav ===================== -->
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="#top">🍜 Seoul&nbsp;<span class="brand-dim">× ICML 2026</span></a>
+      <nav class="nav-links">
+        <a href="#about">About</a>
+        <a href="#map-section">Map</a>
+        <a href="#eat">Eat</a>
+        <a href="#explore">Explore</a>
+        <a href="#tips">Tips</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ===================== Hero ===================== -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <p class="eyebrow">A local's guide · COEX, Seoul</p>
+        <h1>Welcome to Seoul<br />for <span class="accent">ICML&nbsp;2026</span>.</h1>
+        <p class="lede">
+          The conference is happening right in my neighborhood, so here are the
+          restaurants I actually eat at and the spots around the city I'd send a
+          friend to. Wander, eat well, and say hi.
+        </p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#map-section">Open the map</a>
+          <a class="btn btn-ghost" href="#about">Who's this?</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== About + contact =====================
+         ✎ EDIT ME: make this sound like you. -->
+    <section id="about" class="section">
+      <div class="container about-grid">
+        <div class="about-avatar" aria-hidden="true">🙋‍♂️</div>
+        <div class="about-text">
+          <h2>About me</h2>
+          <p>
+            Hi — I'm <strong>Minbyul Jeong</strong>, a researcher on the
+            Search &amp; Agent team at <strong>Upstage</strong> (the team behind
+            the Solar models). I live just a few minutes from COEX, so when I
+            heard ICML 2026 was landing right next door, I wanted to put together
+            a little welcome guide for everyone coming to Seoul.
+          </p>
+          <p>
+            Everything here is first-hand: places I go to, not a top-10 list off
+            the internet. If you're in town for the conference and want a
+            recommendation, a coffee, or just to say hello — please reach out.
+            I'm always happy to talk research, food, or Seoul.
+          </p>
+          <p class="contact-line">
+            <a class="btn btn-primary" href="mailto:wjdalsquf@gmail.com?subject=Hello%20from%20ICML%202026">
+              ✉️ Email me — wjdalsquf@gmail.com
+            </a>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== The map ===================== -->
+    <section id="map-section" class="section section-tint">
+      <div class="container">
+        <h2>The map</h2>
+        <p class="section-sub">
+          Everything below, pinned around COEX. Tap a pin for details and a
+          Google&nbsp;Maps link. Use the filters to narrow it down.
+        </p>
+        <div id="filters" class="filters" role="group" aria-label="Filter places by category"></div>
+        <div id="map" role="application" aria-label="Map of recommended places in Seoul"></div>
+        <p id="map-fallback" class="map-fallback" hidden></p>
+      </div>
+    </section>
+
+    <!-- ===================== Eat ===================== -->
+    <section id="eat" class="section">
+      <div class="container">
+        <h2>🍽️ Eat</h2>
+        <p class="section-sub">Restaurants &amp; dessert I keep going back to.</p>
+        <div id="eat-cards" class="cards"></div>
+      </div>
+    </section>
+
+    <!-- ===================== Explore ===================== -->
+    <section id="explore" class="section section-tint">
+      <div class="container">
+        <h2>🌳 Explore</h2>
+        <p class="section-sub">Places worth a detour — parks, views, and a coffee pilgrimage.</p>
+        <div id="explore-cards" class="cards"></div>
+      </div>
+    </section>
+
+    <!-- ===================== Practical tips ===================== -->
+    <section id="tips" class="section">
+      <div class="container">
+        <h2>Good to know</h2>
+        <div class="tips">
+          <div class="tip">
+            <span class="tip-ico">🗺️</span>
+            <div>
+              <h3>Use Naver Map or Kakao Map</h3>
+              <p>Google Maps walking &amp; transit directions are limited in Korea.
+                 <strong>Naver Map</strong> / <strong>Kakao Map</strong> (English supported)
+                 are what locals use — download one before you wander.</p>
+            </div>
+          </div>
+          <div class="tip">
+            <span class="tip-ico">💳</span>
+            <div>
+              <h3>Grab a T-money card</h3>
+              <p>Buy one at any convenience store (GS25, CU, 7-Eleven), tap to ride
+                 every subway and bus, and even pay at convenience stores.</p>
+            </div>
+          </div>
+          <div class="tip">
+            <span class="tip-ico">🚇</span>
+            <div>
+              <h3>Getting to COEX</h3>
+              <p>Subway <strong>Line 2 → Samseong Station (삼성역)</strong>, exit 5/6,
+                 connects straight into COEX. From Incheon Airport it's the AREX +
+                 Line 2 (~75 min) or a limousine bus.</p>
+            </div>
+          </div>
+          <div class="tip">
+            <span class="tip-ico">📶</span>
+            <div>
+              <h3>Stay connected</h3>
+              <p>An eSIM or a pocket Wi-Fi from the airport makes maps and translation
+                 effortless. Free Wi-Fi is common in cafes and the subway.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== Footer ===================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Made with 🍚 for everyone visiting Seoul for <strong>ICML 2026</strong>.</p>
+      <p>
+        Say hi: <a href="mailto:wjdalsquf@gmail.com">wjdalsquf@gmail.com</a>
+        · <a href="https://github.com/minstar/ICML2026">source on GitHub</a>
+      </p>
+    </div>
+  </footer>
+
+  <!-- Leaflet -->
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+          integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <script src="js/app.js" defer></script>
+</body>
+</html>

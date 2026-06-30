@@ -1,0 +1,62 @@
+[
+  {
+    "name": "Terres de Café (Yangjae)",
+    "name_ko": "",
+    "category": "cafe",
+    "note": "Specialty-coffee roaster — a destination cafe in Yangjae. (Map link routes you there from COEX.)",
+    "lat": 37.4772557,
+    "lng": 127.0407827,
+    "maps_url": "https://www.google.co.kr/maps/dir/COEX+Convention+%26+Exhibition+Center,+513+Yeongdong-daero,+Gangnam+District,+Seoul/Terres+de+Cafe+Yangjae,+111+Yangjaecheon-ro,+Seocho+District,+Seoul/data=!4m13!4m12!1m5!1m1!1s0x357ca536e4738c97:0x336c7537649c9fe4!2m2!1d127.059151!2d37.5116828!1m5!1m1!1s0x357ca7c5b4dfa0bd:0xf184212ee80d1ae5!2m2!1d127.0407827!2d37.4772557?entry=ttu&g_ep=EgoyMDI2MDYyNC4wIKXMDSoASAFQAw%3D%3D",
+    "tags": ["coffee"]
+  },
+  {
+    "name": "Cheonggyesan",
+    "name_ko": "청계산",
+    "category": "nature",
+    "note": "A popular hiking mountain on Seoul's southern edge — trails for every level.",
+    "lat": 37.4141657,
+    "lng": 127.0415787,
+    "maps_url": "https://www.google.co.kr/maps/place/Cheonggyesan/data=!4m6!3m5!1s0x357b58ad611b1d2f:0xb665e2a3470008b6!8m2!3d37.4141657!4d127.0415787!16s%2Fm%2F04mz9fd?entry=ttu&g_ep=EgoyMDI2MDYyNC4wIKXMDSoASAFQAw%3D%3D",
+    "tags": ["hiking", "mountain"]
+  },
+  {
+    "name": "Seokchon Lake Park",
+    "name_ko": "석촌호수",
+    "category": "nature",
+    "note": "Lake-side park ringing Lotte World — famous for spring cherry blossoms.",
+    "lat": 37.5113096,
+    "lng": 127.1051525,
+    "maps_url": "https://www.google.co.kr/maps/place/Seokchon+Lake+Park/data=!4m10!1m2!2m1!1z7ISd7LSM7Zi47IiY!3m6!1s0x357ca5a160d93813:0xbed35a5a8203b9cc!8m2!3d37.5113096!4d127.1051525!15sCgzshJ3stIztmLjsiJhaDyIN7ISd7LSMIO2YuOyImJIBBHBhcmvgAQA!16s%2Fg%2F121k845z?entry=ttu&g_ep=EgoyMDI2MDYyNC4wIKXMDSoASAFQAw%3D%3D",
+    "tags": ["park", "walk", "cherry-blossom"]
+  },
+  {
+    "name": "Olympic Park",
+    "name_ko": "올림픽공원",
+    "category": "nature",
+    "note": "Sprawling park on the 1988 Olympic grounds — lawns, sculpture, and the famous lone tree.",
+    "lat": 37.5206868,
+    "lng": 127.1214941,
+    "maps_url": "http://google.co.kr/maps/place/Olympic+Park/data=!3m1!4b1!4m6!3m5!1s0x357ca5610ed8f483:0x5e38157c0815a26f!8m2!3d37.5206868!4d127.1214941!16zL20vMDk1OWM5?entry=ttu&g_ep=EgoyMDI2MDYyNC4wIKXMDSoASAFQAw%3D%3D",
+    "tags": ["park", "walk"]
+  },
+  {
+    "name": "Jamsil Hangang Park",
+    "name_ko": "잠실한강공원",
+    "category": "nature",
+    "note": "A Han River park — bike paths, river breezes, and skyline views.",
+    "lat": 37.5175896,
+    "lng": 127.0867236,
+    "maps_url": "https://www.google.co.kr/maps/place/Jamsil+Hangang+Park/data=!4m6!3m5!1s0x357ca4553eca01b3:0x7f584b41ff737fc6!8m2!3d37.5175896!4d127.0867236!16s%2Fg%2F1tjgmjr1?entry=ttu&g_ep=EgoyMDI2MDYyNC4wIKXMDSoASAFQAw%3D%3D",
+    "tags": ["park", "river"]
+  },
+  {
+    "name": "Seoul Forest",
+    "name_ko": "서울숲",
+    "category": "nature",
+    "note": "Seoul's big green retreat — woodland walks, a deer enclosure, and wide lawns.",
+    "lat": 37.5443,
+    "lng": 127.0374,
+    "maps_url": "https://www.google.co.kr/maps/search/%EC%84%9C%EC%9A%B8%EC%88%B2/data=!3m1!4b1?entry=ttu&g_ep=EgoyMDI2MDYyNC4wIKXMDSoASAFQAw%3D%3D",
+    "tags": ["park", "walk"]
+  }
+]
