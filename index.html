@@ -1,182 +1,181 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Seoul × ICML 2026 — a local's guide</title>
-  <meta name="description" content="Restaurants I love and places worth seeing around COEX, from a local attending ICML 2026 in Seoul." />
-
-  <!-- Nice link previews when shared -->
-  <meta property="og:type" content="website" />
-  <meta property="og:title" content="Seoul × ICML 2026 — a local's guide" />
-  <meta property="og:description" content="Restaurants I love and places worth seeing around COEX, from a local attending ICML 2026." />
-
-  <!-- Emoji favicon, no asset file needed -->
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🍜%3C/text%3E%3C/svg%3E" />
-
-  <!-- Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
-
-  <!-- Leaflet map -->
-  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
-        integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
-
-  <link rel="stylesheet" href="css/style.css" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Seoul Breaks • Local picks</title>
+<meta name="description" content="Minbyul’s Seoul shortlist. Thirteen food and drink stops, five walks and three short itineraries with Korean place names, Naver Map and Google Maps links.">
+<link rel="canonical" href="https://minstar.github.io/ICML2026/">
+<link rel="icon" href="https://seoul-breaks.wigglybread1024.chatgpt.site/favicon.svg">
+<meta property="og:title" content="Seoul Breaks • Local picks">
+<meta property="og:image" content="https://seoul-breaks.wigglybread1024.chatgpt.site/seoul.webp">
+<meta property="og:description" content="Where to eat and walk in Seoul, from lunch near COEX to an evening by the lake.">
+<style>
+:root{--ink:#152e48;--rust:#b6401c;--rule:#dbd9cb;--warm:#fffcf5;--base:clamp(18px,6vw,105px)}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:var(--warm);font:1rem/1.55 system-ui,sans-serif}
+h1,h2,h3,p{margin:0}
+h1,h2,h3,.logo{font-family:Georgia,'Times New Roman',serif;line-height:1.05;letter-spacing:-.04em}
+.wrap{width:calc(100% - var(--base)*2);max-width:1210px;margin-inline:auto}
+a{color:inherit;text-underline-offset:4px;text-decoration-thickness:1px}
+a:hover{color:var(--rust)}
+a:focus-visible,summary:focus-visible{outline:3px solid #e7683d;outline-offset:4px}
+header,.line,.maps,.map-row,footer .wrap,nav,.logo{display:flex;align-items:center;justify-content:space-between;gap:18px}
+header{min-height:76px}nav{gap:clamp(17px,2.5vw,40px)}
+nav a,.pill,.maps a,footer{font-size:.925rem}
+nav a,.pill,.logo,.walk{text-decoration:none}
+nav a,.maps a,.pill{font-weight:600}
+.logo{font-size:1.7rem;gap:10px;font-weight:bold}
+.logo img{width:34px;height:34px}
+.hero{background:#fcede0 url(https://seoul-breaks.wigglybread1024.chatgpt.site/seoul.webp) center center/100% 100% no-repeat;display:flex;align-items:center;min-height:clamp(360px,33.34vw,605px)}
+.headline{padding:34px 0;max-width:min(32vw,380px)}
+.kicker,.area{font-size:.785rem;letter-spacing:.13em;color:var(--rust);text-transform:uppercase;font-weight:750}
+h1{font-size:clamp(3.7rem,6.4vw,6.8rem);line-height:.98;margin:14px 0 18px;font-weight:500;letter-spacing:-.055em}
+em{color:#c44117}
+.headline p{line-height:1.45;margin-bottom:23px;max-width:32ch;font-size:clamp(1rem,1.28vw,1.185rem)}
+.pill{display:inline-flex;align-items:center;padding:12px 23px;border-radius:30px;background:var(--ink);color:white}
+.pill:hover{background:var(--rust);color:white}
+section,.block{scroll-margin-top:20px}
+.block{margin-block:clamp(46px,5vw,75px)}
+.line{align-items:baseline;margin-bottom:24px}
+.line>a{font-size:.965rem;font-weight:600}
+h2{font-size:clamp(2.15rem,3.3vw,3.35rem);font-weight:500}
+h3{font-size:clamp(1.45rem,2.05vw,2rem)}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,2.3vw,40px)}
+.pic{background:#f4dfc6 url(https://seoul-breaks.wigglybread1024.chatgpt.site/places.webp) 0 0/300% 200% no-repeat;aspect-ratio:1.6;border-radius:9px;display:block;margin-bottom:16px}
+.walk:nth-child(2) .pic{background-position:50% 0}
+.walk:nth-child(3) .pic{background-position:100% 0}
+.walk h3{margin:6px 0 7px}
+.walk:hover h3{text-decoration:underline;text-underline-offset:5px}
+.walk p,article p,details p,#about p,#map-section p{color:#49596a}
+.pair,.index{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:clamp(24px,5vw,70px)}
+article{border-top:1px solid var(--rule);padding:21px 0 25px;display:flex;flex-direction:column;align-items:start;scroll-margin-top:25px}
+article h3{margin:5px 0 6px}article p{margin:13px 0 6px;max-width:49ch}
+article:target{border-color:var(--rust)}
+[lang=ko]{font-weight:500;font-size:.9375rem;word-break:keep-all}
+.maps{gap:20px;justify-content:start;margin-top:auto}
+.maps a{padding:8px 0;white-space:nowrap}
+.tint{padding:clamp(35px,5vw,60px) 0;background:#f4eee2}
+.index{margin-top:22px}
+.map-row{border-top:1px solid #cdc9bf;padding:12px 0;flex-wrap:wrap;gap:2px 12px}
+.map-row>a{font-weight:650;text-decoration:none}.map-row .maps{margin-top:0}
+details{border-top:1px solid var(--rule);padding:18px 0}
+summary{font-weight:650;font-size:1.1rem;cursor:pointer}
+details p,#about p{margin-top:12px;max-width:65ch}
+#seoul-sponsor:not([hidden]){display:block;width:calc(100% - var(--base)*2);max-width:1210px;margin:34px auto;padding:25px;background:#f4eee2;border-left:3px solid var(--rust)}
+footer{background:var(--ink);color:white;padding:28px 0}
+footer a:hover{color:#ffbc8d}footer .wrap{flex-wrap:wrap}
+@media(min-width:1700px){.hero .wrap{max-width:unset;width:81%}}
+@media(max-width:940px){.hero{background-size:auto 100%;background-position:41% bottom}.headline{max-width:33.5vw}h1{font-size:6.8vw}.logo{font-size:1.5rem}.pair,.index{column-gap:32px}.map-row{flex-direction:column;align-items:start}}
+@media(max-width:760px){
+header{flex-wrap:wrap;gap:11px;padding:16px 0 9px}nav{width:100%;gap:8px}nav a{padding:5px 0;font-size:.9rem}
+.hero{display:block;background-size:170% auto;background-position:100% bottom;background-color:#ffeed4;min-height:0}
+.headline{max-width:unset;padding:34px 0 56vw}h1{font-size:clamp(3.75rem,12vw,5rem);margin:12px 0}.headline p{max-width:32ch;margin-bottom:17px}
+h1 br{display:none}.grid,.pair{grid-template-columns:1fr}.grid{gap:25px}.line{align-items:baseline;flex-wrap:wrap;gap:10px}.block{margin-block:38px}
+.maps{gap:17px}.index{grid-template-columns:1fr}.map-row{flex-direction:row;align-items:center;gap:2px 15px}.pic{margin-bottom:11px}.walk h3,article h3{font-size:1.75rem}
+}
+@media(max-width:440px){h1 br{display:block}.map-row{flex-direction:column;align-items:start}.map-row .maps a{padding:6px 0}}
+</style>
+<script defer src="https://seoul-breaks.wigglybread1024.chatgpt.site/legacy.js"></script>
 </head>
 <body>
-  <!-- ===================== Header / nav ===================== -->
-  <header class="site-header">
-    <div class="container nav">
-      <a class="brand" href="#top">🍜 Seoul&nbsp;<span class="brand-dim">× ICML 2026</span></a>
-      <nav class="nav-links">
-        <a href="#about">About</a>
-        <a href="#map-section">Map</a>
-        <a href="#eat">Eat</a>
-        <a href="#explore">Explore</a>
-        <a href="#tips">Tips</a>
-      </nav>
-    </div>
-  </header>
-
-  <main id="top">
-    <!-- ===================== Hero ===================== -->
-    <section class="hero">
-      <div class="container hero-inner">
-        <p class="eyebrow">A local's guide · COEX, Seoul</p>
-        <h1>Welcome to Seoul<br />for <span class="accent">ICML&nbsp;2026</span>.</h1>
-        <p class="lede">
-          The conference is happening right in my neighborhood, so here are the
-          restaurants I actually eat at and the spots around the city I'd send a
-          friend to. Wander, eat well, and say hi.
-        </p>
-        <div class="hero-cta">
-          <a class="btn btn-primary" href="#map-section">Open the map</a>
-          <a class="btn btn-ghost" href="#about">Who's this?</a>
-        </div>
-      </div>
-    </section>
-
-    <!-- ===================== About + contact =====================
-         ✎ EDIT ME: make this sound like you. -->
-    <section id="about" class="section">
-      <div class="container about-grid">
-        <div class="about-avatar" aria-hidden="true">🙋‍♂️</div>
-        <div class="about-text">
-          <h2>About me</h2>
-          <p>
-            Hi — I'm <strong>Minbyul Jeong</strong>, a researcher on the
-            Search &amp; Agent team at <strong>Upstage</strong> (the team behind
-            the Solar models). I live just a few minutes from COEX, so when I
-            heard ICML 2026 was landing right next door, I wanted to put together
-            a little welcome guide for everyone coming to Seoul.
-          </p>
-          <p>
-            Everything here is first-hand: places I go to, not a top-10 list off
-            the internet. If you're in town for the conference and want a
-            recommendation, a coffee, or just to say hello — please reach out.
-            I'm always happy to talk research, food, or Seoul.
-          </p>
-          <p class="contact-line">
-            <a class="btn btn-primary" href="mailto:wjdalsquf@gmail.com?subject=Hello%20from%20ICML%202026">
-              ✉️ Email me — wjdalsquf@gmail.com
-            </a>
-          </p>
-        </div>
-      </div>
-    </section>
-
-    <!-- ===================== The map ===================== -->
-    <section id="map-section" class="section section-tint">
-      <div class="container">
-        <h2>The map</h2>
-        <p class="section-sub">
-          Everything below, pinned around COEX. Tap a pin for details and a
-          Google&nbsp;Maps link. Use the filters to narrow it down.
-        </p>
-        <div id="filters" class="filters" role="group" aria-label="Filter places by category"></div>
-        <div id="map" role="application" aria-label="Map of recommended places in Seoul"></div>
-        <p id="map-fallback" class="map-fallback" hidden></p>
-      </div>
-    </section>
-
-    <!-- ===================== Eat ===================== -->
-    <section id="eat" class="section">
-      <div class="container">
-        <h2>🍽️ Eat</h2>
-        <p class="section-sub">Restaurants &amp; dessert I keep going back to.</p>
-        <div id="eat-cards" class="cards"></div>
-      </div>
-    </section>
-
-    <!-- ===================== Explore ===================== -->
-    <section id="explore" class="section section-tint">
-      <div class="container">
-        <h2>🌳 Explore</h2>
-        <p class="section-sub">Places worth a detour — parks, views, and a coffee pilgrimage.</p>
-        <div id="explore-cards" class="cards"></div>
-      </div>
-    </section>
-
-    <!-- ===================== Practical tips ===================== -->
-    <section id="tips" class="section">
-      <div class="container">
-        <h2>Good to know</h2>
-        <div class="tips">
-          <div class="tip">
-            <span class="tip-ico">🗺️</span>
-            <div>
-              <h3>Use Naver Map or Kakao Map</h3>
-              <p>Google Maps walking &amp; transit directions are limited in Korea.
-                 <strong>Naver Map</strong> / <strong>Kakao Map</strong> (English supported)
-                 are what locals use — download one before you wander.</p>
-            </div>
-          </div>
-          <div class="tip">
-            <span class="tip-ico">💳</span>
-            <div>
-              <h3>Grab a T-money card</h3>
-              <p>Buy one at any convenience store (GS25, CU, 7-Eleven), tap to ride
-                 every subway and bus, and even pay at convenience stores.</p>
-            </div>
-          </div>
-          <div class="tip">
-            <span class="tip-ico">🚇</span>
-            <div>
-              <h3>Getting to COEX</h3>
-              <p>Subway <strong>Line 2 → Samseong Station (삼성역)</strong>, exit 5/6,
-                 connects straight into COEX. From Incheon Airport it's the AREX +
-                 Line 2 (~75 min) or a limousine bus.</p>
-            </div>
-          </div>
-          <div class="tip">
-            <span class="tip-ico">📶</span>
-            <div>
-              <h3>Stay connected</h3>
-              <p>An eSIM or a pocket Wi-Fi from the airport makes maps and translation
-                 effortless. Free Wi-Fi is common in cafes and the subway.</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <!-- ===================== Footer ===================== -->
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <p>Made with 🍚 for everyone visiting Seoul for <strong>ICML 2026</strong>.</p>
-      <p>
-        Say hi: <a href="mailto:wjdalsquf@gmail.com">wjdalsquf@gmail.com</a>
-        · <a href="https://github.com/minstar/ICML2026">source on GitHub</a>
-      </p>
-    </div>
-  </footer>
-
-  <!-- Leaflet -->
-  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
-          integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
-  <script src="js/app.js" defer></script>
+<header class="wrap">
+<a class="logo" href="https://seoul-breaks.wigglybread1024.chatgpt.site/"><img src="https://seoul-breaks.wigglybread1024.chatgpt.site/favicon.svg" alt="">Seoul Breaks</a>
+<nav aria-label="Page sections"><a href="#eat">Eat</a><a href="#explore">Explore</a><a href="#map-section">Maps</a><a href="#tips">Tips</a><a href="#about">About</a></nav>
+</header>
+<main>
+<div class="hero"><div class="wrap"><div class="headline">
+<div class="kicker">Minbyul’s local picks</div>
+<h1>A taste <br>of <em>Seoul.</em></h1>
+<p>Thirteen places to eat and drink, five walks and a Korean name for every stop.</p>
+<a class="pill" href="#eat">Find a bite</a>
+</div></div></div>
+<section class="wrap block" id="walks"><div class="line"><h2>How long do you have?</h2><a href="https://seoul-breaks.wigglybread1024.chatgpt.site/">Full travel guide</a></div>
+<div class="grid">
+<a class="walk" href="https://seoul-breaks.wigglybread1024.chatgpt.site/walks/coex-lunch"><span class="pic"></span><span class="area">One hour · Gangnam</span><h3>Lunch under one roof</h3><p>Start with a bowl of gomtang, then find a seat beneath the high shelves at Starfield Library.</p></a>
+<a class="walk" href="https://seoul-breaks.wigglybread1024.chatgpt.site/walks/jamsil-after-dark"><span class="pic"></span><span class="area">Two hours · Jamsil</span><h3>The lake at dusk</h3><p>Watch the tower lights shimmer on the water before dinner on Songridan-gil.</p></a>
+<a class="walk" href="https://seoul-breaks.wigglybread1024.chatgpt.site/walks/gwangjang-market-walk"><span class="pic"></span><span class="area">Half a day · Jongno</span><h3>A morning at the market</h3><p>Follow Cheonggyecheon downstream to the griddles and noodle stalls at Gwangjang Market.</p></a>
+</div></section>
+<section class="wrap block" id="eat"><div class="line"><h2>Food, coffee &amp; drinks</h2><a href="https://seoul-breaks.wigglybread1024.chatgpt.site/food">What to order in Korean</a></div><div class="pair"><article id="hadongkwan"><span class="area">COEX · Beef soup</span><h3>Hadongkwan</h3><span lang="ko">하동관 코엑스몰직영점</span><p>On B1 of COEX Mall, ask for gomtang (곰탕). Taste the clear broth first, then try a bite of the crunchy radish kimchi with your rice.</p><div class="maps"><a target="_blank" rel="noopener noreferrer" aria-label="Hadongkwan on Naver Map" href="https://map.naver.com/p/search/%ED%95%98%EB%8F%99%EA%B4%80%20%EC%BD%94%EC%97%91%EC%8A%A4%EB%AA%B0%EC%A7%81%EC%98%81%EC%A0%90">Naver Map</a><a target="_blank" rel="noopener noreferrer" aria-label="Hadongkwan on Google Maps" href="https://www.google.com/maps/search/?api=1&amp;query=%ED%95%98%EB%8F%99%EA%B4%80%20%EC%BD%94%EC%97%91%EC%8A%A4%EB%AA%B0%EC%A7%81%EC%98%81%EC%A0%90%20%EC%84%9C%EC%9A%B8">Google Maps</a></div></article>
+<article id="baegmidang"><span class="area">Samseong · Soft serve</span><h3>Baegmidang</h3><span lang="ko">백미당 현대백화점 무역센터점</span><p>For a cool finish to lunch, order the milk soft serve. Look for the Trade Center branch of Hyundai Department Store when choosing your pin.</p><div class="maps"><a target="_blank" rel="noopener noreferrer" aria-label="Baegmidang on Naver Map" href="https://map.naver.com/p/search/%EB%B0%B1%EB%AF%B8%EB%8B%B9%20%ED%98%84%EB%8C%80%EB%B0%B1%ED%99%94%EC%A0%90%20%EB%AC%B4%EC%97%AD%EC%84%BC%ED%84%B0%EC%A0%90">Naver Map</a><a target="_blank" rel="noopener noreferrer" aria-label="Baegmidang on Google Maps" href="https://www.google.com/maps/search/?api=1&amp;query=%EB%B0%B1%EB%AF%B8%EB%8B%B9%20%ED%98%84%EB%8C%80%EB%B0%B1%ED%99%94%EC%A0%90%20%EB%AC%B4%EC%97%AD%EC%84%BC%ED%84%B0%EC%A0%90%20%EC%84%9C%EC%9A%B8">Google Maps</a></div></article>
+<article id="paulies-pizza"><span class="area">Parnas Mall · Pizza</span><h3>Paulie’s Pizza</h3><span lang="ko">폴리스 파르나스몰점</span><p>Share a New York–style pie. Follow signs for Parnas Mall and look for unit F13 on B1, at 521 Teheran-ro.</p><div class="maps"><a target="_blank" rel="noopener noreferrer" aria-label="Paulie’s Pizza on Naver Map" href="https://map.naver.com/p/search/%ED%8F%B4%EB%A6%AC%EC%8A%A4%20%ED%8C%8C%EB%A5%B4%EB%82%98%EC%8A%A4%EB%AA%B0%EC%A0%90">Naver Map</a><a target="_blank" rel="noopener noreferrer" aria-label="Paulie’s Pizza on Google Maps" href="https://www.google.com/maps/search/?api=1&amp;query=%ED%8F%B4%EB%A6%AC%EC%8A%A4%20%ED%8C%8C%EB%A5%B4%EB%82%98%EC%8A%A4%EB%AA%B0%EC%A0%90%20%EC%84%9C%EC%9A%B8">Google Maps</a></div></article>
+<article id="sushi-hiroba"><span class="area">Samseong · Sushi</span><h3>Sushi Hiroba</h3><span lang="ko">스시히로바 삼성동본점</span><p>At 620 Samseong-ro, watch the conveyor belt make a full turn before you pick a plate. The Samseong branch is near Samseong Jungang Station.</p><div class="maps"><a target="_blank" rel="noopener noreferrer" aria-label="Sushi Hiroba on Naver Map" href="https://map.naver.com/p/search/%EC%8A%A4%EC%8B%9C%ED%9E%88%EB%A1%9C%EB%B0%94%20%EC%82%BC%EC%84%B1%EB%8F%99%EB%B3%B8%EC%A0%90">Naver Map</a><a target="_blank" rel="noopener noreferrer" aria-label="Sushi Hiroba on Google Maps" href="https://www.google.com/maps/search/?api=1&amp;query=%EC%8A%A4%EC%8B%9C%ED%9E%88%EB%A1%9C%EB%B0%94%20%EC%82%BC%EC%84%B1%EB%8F%99%EB%B3%B8%EC%A0%90%20%EC%84%9C%EC%9A%B8">Google Maps</a></div></article>
+<article id="sindonggung"><span class="area">Seolleung · Pork bone stew</span><h3>Sindonggung</h3><span lang="ko">신동궁감자탕 선릉점</span><p>For a shared meal, ask for gamjatang (감자탕), a pot of pork bones and potatoes. If you’re on your own, ask about a single bowl of ppyeo haejangguk (뼈해장국).</p><div class="maps"><a target="_blank" rel="noopener noreferrer" aria-label="Sindonggung on Naver Map" href="https://map.naver.com/p/search/%EC%8B%A0%EB%8F%99%EA%B6%81%EA%B0%90%EC%9E%90%ED%83%95%20%EC%84%A0%EB%A6%89%EC%A0%90">Naver Map</a><a target="_blank" rel="noopener noreferrer" aria-label="Sindonggung on Google Maps" href="https://www.google.com/maps/search/?api=1&amp;query=%EC%8B%A0%EB%8F%99%EA%B6%81%EA%B0%90%EC%9E%90%ED%83%95%20%EC%84%A0%EB%A6%89%EC%A0%90%20%EC%84%9C%EC%9A%B8">Google Maps</a></div></article>
+<article id="dongria"><span class="area">Seolleung · Pork barbecue</span><h3>Dongria</h3><span lang="ko">돈그리아 선릉</span><p>Bring a friend to the grill near Seolleung Station. Start with pork collar (목살) and check the minimum order before choosing a second cut.</p><div class="maps"><a target="_blank" rel="noopener noreferrer" aria-label="Dongria on Naver Map" href="https://map.naver.com/p/search/%EB%8F%88%EA%B7%B8%EB%A6%AC%EC%95%84%20%EC%84%A0%EB%A6%89">Naver Map</a><a target="_blank" rel="noopener noreferrer" aria-label="Dongria on Google Maps" href="https://www.google.com/maps/search/?api=1&amp;query=%EB%8F%88%EA%B7%B8%EB%A6%AC%EC%95%84%20%EC%84%A0%EB%A6%89%20%EC%84%9C%EC%9A%B8">Google Maps</a></div></article>
+<article id="yangsando"><span class="area">Yeoksam · Eel over rice</span><h3>Yangsando</h3><span lang="ko">양산도 역삼점</span><p>Look for hitsumabushi (히츠마부시) on the menu. Try a few bites of grilled eel and rice on their own before mixing in the condiments.</p><div class="maps"><a target="_blank" rel="noopener noreferrer" aria-label="Yangsando on Naver Map" href="https://map.naver.com/p/search/%EC%96%91%EC%82%B0%EB%8F%84%20%EC%97%AD%EC%82%BC%EC%A0%90">Naver Map</a><a target="_blank" rel="noopener noreferrer" aria-label="Yangsando on Google Maps" href="https://www.google.com/maps/search/?api=1&amp;query=%EC%96%91%EC%82%B0%EB%8F%84%20%EC%97%AD%EC%82%BC%EC%A0%90%20%EC%84%9C%EC%9A%B8">Google Maps</a></div></article>
+<article id="samwon-garden"><span class="area">Apgujeong · Beef barbecue</span><h3>Samwon Garden</h3><span lang="ko">삼원가든 본점</span><p>Set aside time for a sit-down meal at 835 Eonju-ro. Look for marinated beef ribs (양념갈비) and check the size and price of each portion.</p><div class="maps"><a target="_blank" rel="noopener noreferrer" aria-label="Samwon Garden on Naver Map" href="https://map.naver.com/p/search/%EC%82%BC%EC%9B%90%EA%B0%80%EB%93%A0%20%EB%B3%B8%EC%A0%90">Naver Map</a><a target="_blank" rel="noopener noreferrer" aria-label="Samwon Garden on Google Maps" href="https://www.google.com/maps/search/?api=1&amp;query=%EC%82%BC%EC%9B%90%EA%B0%80%EB%93%A0%20%EB%B3%B8%EC%A0%90%20%EC%84%9C%EC%9A%B8">Google Maps</a></div></article>
+<article id="yucheon-naengmyeon"><span class="area">Pungnap · Cold noodles</span><h3>Yucheon Naengmyeon</h3><span lang="ko">유천냉면 풍납본점</span><p>Choose mul naengmyeon (물냉면) for noodles in icy broth. Taste it before adding vinegar or mustard. The original branch is in Pungnap.</p><div class="maps"><a target="_blank" rel="noopener noreferrer" aria-label="Yucheon Naengmyeon on Naver Map" href="https://map.naver.com/p/search/%EC%9C%A0%EC%B2%9C%EB%83%89%EB%A9%B4%20%ED%92%8D%EB%82%A9%EB%B3%B8%EC%A0%90">Naver Map</a><a target="_blank" rel="noopener noreferrer" aria-label="Yucheon Naengmyeon on Google Maps" href="https://www.google.com/maps/search/?api=1&amp;query=%EC%9C%A0%EC%B2%9C%EB%83%89%EB%A9%B4%20%ED%92%8D%EB%82%A9%EB%B3%B8%EC%A0%90%20%EC%84%9C%EC%9A%B8">Google Maps</a></div></article>
+<article id="soinsu-seoul"><span class="area">Seongsu · Korean barbecue</span><h3>Soinsu Seoul</h3><span lang="ko">소인수서울 본점</span><p>Near Ttukseom Station, try gopchang (곱창), grilled beef small intestine. For a mix of cuts to share, look for the assorted grill (모둠구이).</p><div class="maps"><a target="_blank" rel="noopener noreferrer" aria-label="Soinsu Seoul on Naver Map" href="https://map.naver.com/p/search/%EC%86%8C%EC%9D%B8%EC%88%98%EC%84%9C%EC%9A%B8%20%EB%B3%B8%EC%A0%90">Naver Map</a><a target="_blank" rel="noopener noreferrer" aria-label="Soinsu Seoul on Google Maps" href="https://www.google.com/maps/search/?api=1&amp;query=%EC%86%8C%EC%9D%B8%EC%88%98%EC%84%9C%EC%9A%B8%20%EB%B3%B8%EC%A0%90%20%EC%84%9C%EC%9A%B8">Google Maps</a></div></article>
+<article id="jeremys-burger"><span class="area">Seoul · Burgers</span><h3>Jeremy’s Burger</h3><span lang="ko">제레미버거</span><p>A quick pick when everyone wants a burger. Search by the Korean name and compare the branches with your next stop before you head out.</p><div class="maps"><a target="_blank" rel="noopener noreferrer" aria-label="Jeremy’s Burger on Naver Map" href="https://map.naver.com/p/search/%EC%A0%9C%EB%A0%88%EB%AF%B8%EB%B2%84%EA%B1%B0">Naver Map</a><a target="_blank" rel="noopener noreferrer" aria-label="Jeremy’s Burger on Google Maps" href="https://www.google.com/maps/search/?api=1&amp;query=%EC%A0%9C%EB%A0%88%EB%AF%B8%EB%B2%84%EA%B1%B0%20%EC%84%9C%EC%9A%B8">Google Maps</a></div></article>
+<article id="terres-de-cafe"><span class="area">Yangjae · Coffee</span><h3>Terres de Café</h3><span lang="ko">떼르드카페 양재</span><p>At 111 Yangjaecheon-ro, ask which beans are on the menu today. Pair a cup of coffee with a stroll along the stream.</p><div class="maps"><a target="_blank" rel="noopener noreferrer" aria-label="Terres de Café on Naver Map" href="https://map.naver.com/p/search/%EB%96%BC%EB%A5%B4%EB%93%9C%EC%B9%B4%ED%8E%98%20%EC%96%91%EC%9E%AC">Naver Map</a><a target="_blank" rel="noopener noreferrer" aria-label="Terres de Café on Google Maps" href="https://www.google.com/maps/search/?api=1&amp;query=%EB%96%BC%EB%A5%B4%EB%93%9C%EC%B9%B4%ED%8E%98%20%EC%96%91%EC%9E%AC%20%EC%84%9C%EC%9A%B8">Google Maps</a></div></article>
+<article id="le-chamber"><span class="area">Cheongdam · Cocktails</span><h3>Le Chamber</h3><span lang="ko">르 챔버 청담</span><p>Look for the bookshelf at the basement entrance, 42 Dosan-daero 55-gil. Tell the bartender whether you prefer something tart, bitter or sweet.</p><div class="maps"><a target="_blank" rel="noopener noreferrer" aria-label="Le Chamber on Naver Map" href="https://map.naver.com/p/search/%EB%A5%B4%20%EC%B1%94%EB%B2%84%20%EC%B2%AD%EB%8B%B4">Naver Map</a><a target="_blank" rel="noopener noreferrer" aria-label="Le Chamber on Google Maps" href="https://www.google.com/maps/search/?api=1&amp;query=%EB%A5%B4%20%EC%B1%94%EB%B2%84%20%EC%B2%AD%EB%8B%B4%20%EC%84%9C%EC%9A%B8">Google Maps</a></div></article></div></section>
+<section class="wrap block" id="explore"><div class="line"><h2>Where to walk</h2><a href="https://seoul-breaks.wigglybread1024.chatgpt.site/places">Place directory</a></div><div class="pair"><article id="seokchon-lake"><span class="area">Jamsil · Evening walk</span><h3>Seokchon Lake</h3><span lang="ko">석촌호수</span><p>From Jamsil Station, Exit 2, make for the eastern half of the lake. Pause on the opposite shore to see the tower reflected in the water.</p><div class="maps"><a target="_blank" rel="noopener noreferrer" aria-label="Seokchon Lake on Naver Map" href="https://map.naver.com/p/search/%EC%84%9D%EC%B4%8C%ED%98%B8%EC%88%98">Naver Map</a><a target="_blank" rel="noopener noreferrer" aria-label="Seokchon Lake on Google Maps" href="https://www.google.com/maps/search/?api=1&amp;query=%EC%84%9D%EC%B4%8C%ED%98%B8%EC%88%98%20%EC%84%9C%EC%9A%B8">Google Maps</a></div></article>
+<article id="olympic-park"><span class="area">Songpa · Outdoor art</span><h3>Olympic Park</h3><span lang="ko">서울 올림픽공원</span><p>Meet under the World Peace Gate, then look for sculptures among the lawns. Pick one loop before setting out. The park covers a lot of ground.</p><div class="maps"><a target="_blank" rel="noopener noreferrer" aria-label="Olympic Park on Naver Map" href="https://map.naver.com/p/search/%EC%84%9C%EC%9A%B8%20%EC%98%AC%EB%A6%BC%ED%94%BD%EA%B3%B5%EC%9B%90">Naver Map</a><a target="_blank" rel="noopener noreferrer" aria-label="Olympic Park on Google Maps" href="https://www.google.com/maps/search/?api=1&amp;query=%EC%84%9C%EC%9A%B8%20%EC%98%AC%EB%A6%BC%ED%94%BD%EA%B3%B5%EC%9B%90%20%EC%84%9C%EC%9A%B8">Google Maps</a></div></article>
+<article id="jamsil-hangang-park"><span class="area">Jamsil · River views</span><h3>Jamsil Hangang Park</h3><span lang="ko">잠실한강공원</span><p>Head to the south bank of the Han River for a picnic. Search for the park at 65 Hangaram-ro to avoid a detour to Seokchon Lake.</p><div class="maps"><a target="_blank" rel="noopener noreferrer" aria-label="Jamsil Hangang Park on Naver Map" href="https://map.naver.com/p/search/%EC%9E%A0%EC%8B%A4%ED%95%9C%EA%B0%95%EA%B3%B5%EC%9B%90">Naver Map</a><a target="_blank" rel="noopener noreferrer" aria-label="Jamsil Hangang Park on Google Maps" href="https://www.google.com/maps/search/?api=1&amp;query=%EC%9E%A0%EC%8B%A4%ED%95%9C%EA%B0%95%EA%B3%B5%EC%9B%90%20%EC%84%9C%EC%9A%B8">Google Maps</a></div></article>
+<article id="seoul-forest"><span class="area">Seongsu · Woodland walk</span><h3>Seoul Forest</h3><span lang="ko">서울숲</span><p>Pack a picnic for the wide family lawn (가족마당), then follow a tree-lined path. Leave time for a stop in the streets of Seongsu.</p><div class="maps"><a target="_blank" rel="noopener noreferrer" aria-label="Seoul Forest on Naver Map" href="https://map.naver.com/p/search/%EC%84%9C%EC%9A%B8%EC%88%B2">Naver Map</a><a target="_blank" rel="noopener noreferrer" aria-label="Seoul Forest on Google Maps" href="https://www.google.com/maps/search/?api=1&amp;query=%EC%84%9C%EC%9A%B8%EC%88%B2%20%EC%84%9C%EC%9A%B8">Google Maps</a></div></article>
+<article id="cheonggyesan"><span class="area">Southern Seoul · Mountain hike</span><h3>Cheonggyesan</h3><span lang="ko">청계산</span><p>Save a half day for the trails. Use Cheonggyesan Station (청계산입구역) as your starting point and check trail conditions before choosing a route.</p><div class="maps"><a target="_blank" rel="noopener noreferrer" aria-label="Cheonggyesan on Naver Map" href="https://map.naver.com/p/search/%EC%B2%AD%EA%B3%84%EC%82%B0">Naver Map</a><a target="_blank" rel="noopener noreferrer" aria-label="Cheonggyesan on Google Maps" href="https://www.google.com/maps/search/?api=1&amp;query=%EC%B2%AD%EA%B3%84%EC%82%B0%20%EC%84%9C%EC%9A%B8">Google Maps</a></div></article></div></section>
+<section class="tint" id="map-section"><div class="wrap"><div class="line"><h2>Map links</h2></div><p>Choose a map app for directions, or select a place name to read its short guide.</p><details id="pins"><summary>Open the interactive map</summary>
+<p>Uses the original local map files and OpenStreetMap. Choose a marker to open Google Maps.</p>
+<div id="map-filters" style="margin:16px 0;display:flex;gap:16px;flex-wrap:wrap"></div>
+<div id="spots" style="height:420px;isolation:isolate;border-radius:14px" aria-label="Local places in Seoul"></div></details>
+<script>
+document.querySelector('#pins').addEventListener('toggle',async function(){
+if(!this.open)return;
+if(this.map){this.map.invalidateSize();return}
+const box=document.getElementById('spots');
+try{
+ const link=document.createElement('link');link.rel='stylesheet';link.href='https://unpkg.com/leaflet@1.9.4/dist/leaflet.css';document.head.appendChild(link);
+ const js=document.createElement('script');js.src='https://unpkg.com/leaflet@1.9.4/dist/leaflet.js';
+ js.integrity='sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=';js.crossOrigin='anonymous';
+ const loaded=new Promise((resolve,reject)=>{js.onload=resolve;js.onerror=reject});document.head.appendChild(js);
+ const datasets=await Promise.all(['restaurants','places'].map(name=>fetch('./data/'+name+'.json').then(r=>r.json())));
+ const items=datasets.flatMap(d=>Array.isArray(d)?d:Object.values(d).filter(Array.isArray).flat()).filter(p=>isFinite(p.lat)&&isFinite(p.lng)&&p.name);
+ if(!items.length)throw Error();await loaded;
+ const map=this.map=L.map(box,{scrollWheelZoom:false});L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'}).addTo(map);
+ map.fitBounds(items.map(p=>[p.lat,p.lng]),{padding:[22,22],maxZoom:15});
+ const layers=new Map();
+ for(const p of items){
+ const cat=p.category||'Other';
+ if(!layers.has(cat)){
+ const group=L.layerGroup().addTo(map);layers.set(cat,group);
+ const label=document.createElement('label'),toggle=document.createElement('input');toggle.type='checkbox';toggle.checked=true;
+ toggle.onchange=()=>toggle.checked?map.addLayer(group):map.removeLayer(group);
+ label.append(toggle,' '+cat.replaceAll('_',' '));document.getElementById('map-filters').append(label);
+ }
+ const card=document.createElement('div'),a=document.createElement('a');a.textContent='Google Maps';a.href='https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(p.lat+','+p.lng);
+ if(p.maps_url&&/^https:\/\/(?:www\.)?google\.(?:com|co\.kr)\/maps\//.test(p.maps_url))a.href=p.maps_url;
+ card.append(p.name,document.createElement('br'),p.name_ko||'',document.createElement('br'),a);
+ L.circleMarker([p.lat,p.lng],{radius:8,color:'white',fillColor:cat==='nature'?'#187360':'#c13c1a',fillOpacity:1,weight:2}).bindPopup(card).addTo(layers.get(cat));
+ }
+}catch{box.style.height='auto';box.textContent='Use the individual map links below if this map is unavailable.'}
+});
+</script>
+<div class="index"><div class="map-row"><a href="#baegmidang">Baegmidang</a><div class="maps"><a target="_blank" rel="noopener noreferrer" aria-label="Baegmidang on Naver Map" href="https://map.naver.com/p/search/%EB%B0%B1%EB%AF%B8%EB%8B%B9%20%ED%98%84%EB%8C%80%EB%B0%B1%ED%99%94%EC%A0%90%20%EB%AC%B4%EC%97%AD%EC%84%BC%ED%84%B0%EC%A0%90">Naver Map</a><a target="_blank" rel="noopener noreferrer" aria-label="Baegmidang on Google Maps" href="https://www.google.com/maps/search/?api=1&amp;query=%EB%B0%B1%EB%AF%B8%EB%8B%B9%20%ED%98%84%EB%8C%80%EB%B0%B1%ED%99%94%EC%A0%90%20%EB%AC%B4%EC%97%AD%EC%84%BC%ED%84%B0%EC%A0%90%20%EC%84%9C%EC%9A%B8">Google Maps</a></div></div>
+<div class="map-row"><a href="#cheonggyesan">Cheonggyesan</a><div class="maps"><a target="_blank" rel="noopener noreferrer" aria-label="Cheonggyesan on Naver Map" href="https://map.naver.com/p/search/%EC%B2%AD%EA%B3%84%EC%82%B0">Naver Map</a><a target="_blank" rel="noopener noreferrer" aria-label="Cheonggyesan on Google Maps" href="https://www.google.com/maps/search/?api=1&amp;query=%EC%B2%AD%EA%B3%84%EC%82%B0%20%EC%84%9C%EC%9A%B8">Google Maps</a></div></div>
+<div class="map-row"><a href="#dongria">Dongria</a><div class="maps"><a target="_blank" rel="noopener noreferrer" aria-label="Dongria on Naver Map" href="https://map.naver.com/p/search/%EB%8F%88%EA%B7%B8%EB%A6%AC%EC%95%84%20%EC%84%A0%EB%A6%89">Naver Map</a><a target="_blank" rel="noopener noreferrer" aria-label="Dongria on Google Maps" href="https://www.google.com/maps/search/?api=1&amp;query=%EB%8F%88%EA%B7%B8%EB%A6%AC%EC%95%84%20%EC%84%A0%EB%A6%89%20%EC%84%9C%EC%9A%B8">Google Maps</a></div></div>
+<div class="map-row"><a href="#hadongkwan">Hadongkwan</a><div class="maps"><a target="_blank" rel="noopener noreferrer" aria-label="Hadongkwan on Naver Map" href="https://map.naver.com/p/search/%ED%95%98%EB%8F%99%EA%B4%80%20%EC%BD%94%EC%97%91%EC%8A%A4%EB%AA%B0%EC%A7%81%EC%98%81%EC%A0%90">Naver Map</a><a target="_blank" rel="noopener noreferrer" aria-label="Hadongkwan on Google Maps" href="https://www.google.com/maps/search/?api=1&amp;query=%ED%95%98%EB%8F%99%EA%B4%80%20%EC%BD%94%EC%97%91%EC%8A%A4%EB%AA%B0%EC%A7%81%EC%98%81%EC%A0%90%20%EC%84%9C%EC%9A%B8">Google Maps</a></div></div>
+<div class="map-row"><a href="#jamsil-hangang-park">Jamsil Hangang Park</a><div class="maps"><a target="_blank" rel="noopener noreferrer" aria-label="Jamsil Hangang Park on Naver Map" href="https://map.naver.com/p/search/%EC%9E%A0%EC%8B%A4%ED%95%9C%EA%B0%95%EA%B3%B5%EC%9B%90">Naver Map</a><a target="_blank" rel="noopener noreferrer" aria-label="Jamsil Hangang Park on Google Maps" href="https://www.google.com/maps/search/?api=1&amp;query=%EC%9E%A0%EC%8B%A4%ED%95%9C%EA%B0%95%EA%B3%B5%EC%9B%90%20%EC%84%9C%EC%9A%B8">Google Maps</a></div></div>
+<div class="map-row"><a href="#jeremys-burger">Jeremy’s Burger</a><div class="maps"><a target="_blank" rel="noopener noreferrer" aria-label="Jeremy’s Burger on Naver Map" href="https://map.naver.com/p/search/%EC%A0%9C%EB%A0%88%EB%AF%B8%EB%B2%84%EA%B1%B0">Naver Map</a><a target="_blank" rel="noopener noreferrer" aria-label="Jeremy’s Burger on Google Maps" href="https://www.google.com/maps/search/?api=1&amp;query=%EC%A0%9C%EB%A0%88%EB%AF%B8%EB%B2%84%EA%B1%B0%20%EC%84%9C%EC%9A%B8">Google Maps</a></div></div>
+<div class="map-row"><a href="#le-chamber">Le Chamber</a><div class="maps"><a target="_blank" rel="noopener noreferrer" aria-label="Le Chamber on Naver Map" href="https://map.naver.com/p/search/%EB%A5%B4%20%EC%B1%94%EB%B2%84%20%EC%B2%AD%EB%8B%B4">Naver Map</a><a target="_blank" rel="noopener noreferrer" aria-label="Le Chamber on Google Maps" href="https://www.google.com/maps/search/?api=1&amp;query=%EB%A5%B4%20%EC%B1%94%EB%B2%84%20%EC%B2%AD%EB%8B%B4%20%EC%84%9C%EC%9A%B8">Google Maps</a></div></div>
+<div class="map-row"><a href="#olympic-park">Olympic Park</a><div class="maps"><a target="_blank" rel="noopener noreferrer" aria-label="Olympic Park on Naver Map" href="https://map.naver.com/p/search/%EC%84%9C%EC%9A%B8%20%EC%98%AC%EB%A6%BC%ED%94%BD%EA%B3%B5%EC%9B%90">Naver Map</a><a target="_blank" rel="noopener noreferrer" aria-label="Olympic Park on Google Maps" href="https://www.google.com/maps/search/?api=1&amp;query=%EC%84%9C%EC%9A%B8%20%EC%98%AC%EB%A6%BC%ED%94%BD%EA%B3%B5%EC%9B%90%20%EC%84%9C%EC%9A%B8">Google Maps</a></div></div>
+<div class="map-row"><a href="#paulies-pizza">Paulie’s Pizza</a><div class="maps"><a target="_blank" rel="noopener noreferrer" aria-label="Paulie’s Pizza on Naver Map" href="https://map.naver.com/p/search/%ED%8F%B4%EB%A6%AC%EC%8A%A4%20%ED%8C%8C%EB%A5%B4%EB%82%98%EC%8A%A4%EB%AA%B0%EC%A0%90">Naver Map</a><a target="_blank" rel="noopener noreferrer" aria-label="Paulie’s Pizza on Google Maps" href="https://www.google.com/maps/search/?api=1&amp;query=%ED%8F%B4%EB%A6%AC%EC%8A%A4%20%ED%8C%8C%EB%A5%B4%EB%82%98%EC%8A%A4%EB%AA%B0%EC%A0%90%20%EC%84%9C%EC%9A%B8">Google Maps</a></div></div>
+<div class="map-row"><a href="#samwon-garden">Samwon Garden</a><div class="maps"><a target="_blank" rel="noopener noreferrer" aria-label="Samwon Garden on Naver Map" href="https://map.naver.com/p/search/%EC%82%BC%EC%9B%90%EA%B0%80%EB%93%A0%20%EB%B3%B8%EC%A0%90">Naver Map</a><a target="_blank" rel="noopener noreferrer" aria-label="Samwon Garden on Google Maps" href="https://www.google.com/maps/search/?api=1&amp;query=%EC%82%BC%EC%9B%90%EA%B0%80%EB%93%A0%20%EB%B3%B8%EC%A0%90%20%EC%84%9C%EC%9A%B8">Google Maps</a></div></div>
+<div class="map-row"><a href="#seokchon-lake">Seokchon Lake</a><div class="maps"><a target="_blank" rel="noopener noreferrer" aria-label="Seokchon Lake on Naver Map" href="https://map.naver.com/p/search/%EC%84%9D%EC%B4%8C%ED%98%B8%EC%88%98">Naver Map</a><a target="_blank" rel="noopener noreferrer" aria-label="Seokchon Lake on Google Maps" href="https://www.google.com/maps/search/?api=1&amp;query=%EC%84%9D%EC%B4%8C%ED%98%B8%EC%88%98%20%EC%84%9C%EC%9A%B8">Google Maps</a></div></div>
+<div class="map-row"><a href="#seoul-forest">Seoul Forest</a><div class="maps"><a target="_blank" rel="noopener noreferrer" aria-label="Seoul Forest on Naver Map" href="https://map.naver.com/p/search/%EC%84%9C%EC%9A%B8%EC%88%B2">Naver Map</a><a target="_blank" rel="noopener noreferrer" aria-label="Seoul Forest on Google Maps" href="https://www.google.com/maps/search/?api=1&amp;query=%EC%84%9C%EC%9A%B8%EC%88%B2%20%EC%84%9C%EC%9A%B8">Google Maps</a></div></div>
+<div class="map-row"><a href="#sindonggung">Sindonggung</a><div class="maps"><a target="_blank" rel="noopener noreferrer" aria-label="Sindonggung on Naver Map" href="https://map.naver.com/p/search/%EC%8B%A0%EB%8F%99%EA%B6%81%EA%B0%90%EC%9E%90%ED%83%95%20%EC%84%A0%EB%A6%89%EC%A0%90">Naver Map</a><a target="_blank" rel="noopener noreferrer" aria-label="Sindonggung on Google Maps" href="https://www.google.com/maps/search/?api=1&amp;query=%EC%8B%A0%EB%8F%99%EA%B6%81%EA%B0%90%EC%9E%90%ED%83%95%20%EC%84%A0%EB%A6%89%EC%A0%90%20%EC%84%9C%EC%9A%B8">Google Maps</a></div></div>
+<div class="map-row"><a href="#soinsu-seoul">Soinsu Seoul</a><div class="maps"><a target="_blank" rel="noopener noreferrer" aria-label="Soinsu Seoul on Naver Map" href="https://map.naver.com/p/search/%EC%86%8C%EC%9D%B8%EC%88%98%EC%84%9C%EC%9A%B8%20%EB%B3%B8%EC%A0%90">Naver Map</a><a target="_blank" rel="noopener noreferrer" aria-label="Soinsu Seoul on Google Maps" href="https://www.google.com/maps/search/?api=1&amp;query=%EC%86%8C%EC%9D%B8%EC%88%98%EC%84%9C%EC%9A%B8%20%EB%B3%B8%EC%A0%90%20%EC%84%9C%EC%9A%B8">Google Maps</a></div></div>
+<div class="map-row"><a href="#sushi-hiroba">Sushi Hiroba</a><div class="maps"><a target="_blank" rel="noopener noreferrer" aria-label="Sushi Hiroba on Naver Map" href="https://map.naver.com/p/search/%EC%8A%A4%EC%8B%9C%ED%9E%88%EB%A1%9C%EB%B0%94%20%EC%82%BC%EC%84%B1%EB%8F%99%EB%B3%B8%EC%A0%90">Naver Map</a><a target="_blank" rel="noopener noreferrer" aria-label="Sushi Hiroba on Google Maps" href="https://www.google.com/maps/search/?api=1&amp;query=%EC%8A%A4%EC%8B%9C%ED%9E%88%EB%A1%9C%EB%B0%94%20%EC%82%BC%EC%84%B1%EB%8F%99%EB%B3%B8%EC%A0%90%20%EC%84%9C%EC%9A%B8">Google Maps</a></div></div>
+<div class="map-row"><a href="#terres-de-cafe">Terres de Café</a><div class="maps"><a target="_blank" rel="noopener noreferrer" aria-label="Terres de Café on Naver Map" href="https://map.naver.com/p/search/%EB%96%BC%EB%A5%B4%EB%93%9C%EC%B9%B4%ED%8E%98%20%EC%96%91%EC%9E%AC">Naver Map</a><a target="_blank" rel="noopener noreferrer" aria-label="Terres de Café on Google Maps" href="https://www.google.com/maps/search/?api=1&amp;query=%EB%96%BC%EB%A5%B4%EB%93%9C%EC%B9%B4%ED%8E%98%20%EC%96%91%EC%9E%AC%20%EC%84%9C%EC%9A%B8">Google Maps</a></div></div>
+<div class="map-row"><a href="#yangsando">Yangsando</a><div class="maps"><a target="_blank" rel="noopener noreferrer" aria-label="Yangsando on Naver Map" href="https://map.naver.com/p/search/%EC%96%91%EC%82%B0%EB%8F%84%20%EC%97%AD%EC%82%BC%EC%A0%90">Naver Map</a><a target="_blank" rel="noopener noreferrer" aria-label="Yangsando on Google Maps" href="https://www.google.com/maps/search/?api=1&amp;query=%EC%96%91%EC%82%B0%EB%8F%84%20%EC%97%AD%EC%82%BC%EC%A0%90%20%EC%84%9C%EC%9A%B8">Google Maps</a></div></div>
+<div class="map-row"><a href="#yucheon-naengmyeon">Yucheon Naengmyeon</a><div class="maps"><a target="_blank" rel="noopener noreferrer" aria-label="Yucheon Naengmyeon on Naver Map" href="https://map.naver.com/p/search/%EC%9C%A0%EC%B2%9C%EB%83%89%EB%A9%B4%20%ED%92%8D%EB%82%A9%EB%B3%B8%EC%A0%90">Naver Map</a><a target="_blank" rel="noopener noreferrer" aria-label="Yucheon Naengmyeon on Google Maps" href="https://www.google.com/maps/search/?api=1&amp;query=%EC%9C%A0%EC%B2%9C%EB%83%89%EB%A9%B4%20%ED%92%8D%EB%82%A9%EB%B3%B8%EC%A0%90%20%EC%84%9C%EC%9A%B8">Google Maps</a></div></div></div></div></section><section id="tips" class="wrap block">
+<div class="line"><h2>Before you go</h2><a href="https://seoul-breaks.wigglybread1024.chatgpt.site/guide">More travel tips</a></div>
+<details open><summary>Which stop works for a short break at COEX?</summary><p>Eat at Hadongkwan and head to Starfield Library if you have time. From Samseong Station, take Exit 5. From Bongeunsa Station, use Exit 7. Save a photo of the sign at your entrance to find it again.</p></details>
+<details><summary>How do I find the right branch?</summary><p>Open the Naver Map link or copy the Korean name under the listing. Match the neighborhood on the map before starting directions. Check the restaurant’s latest break time and last order, especially between lunch and dinner.</p></details>
+<details><summary>What can I say when I’m ready to order?</summary><p>Point to the menu and say <span lang="ko">이거 하나 주세요</span> (igeo hana juseyo), meaning “One of these, please.” For a bowl of beef soup, try <span lang="ko">곰탕 한 그릇 주세요</span>.</p></details>
+</section>
+<section class="wrap block" id="about"><h2>About these picks</h2><p>Minbyul Jeong put this list together for visitors to Seoul. Use it to choose a stop near you, or follow a <a href="https://seoul-breaks.wigglybread1024.chatgpt.site/">Seoul Breaks itinerary</a> for the whole outing.</p><p>Map links open external sites. This page uses aggregate visit counts. Read about <a href="https://seoul-breaks.wigglybread1024.chatgpt.site/privacy">privacy and sponsorship</a>.</p></section>
+<aside id="seoul-sponsor" hidden></aside>
+</main>
+<footer><div class="wrap"><span>Seoul Breaks · Adapted from Minbyul’s ICML 2026 guide</span><a href="https://seoul-breaks.wigglybread1024.chatgpt.site/places">Explore more places</a></div></footer>
 </body>
 </html>
